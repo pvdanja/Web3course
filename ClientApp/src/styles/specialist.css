@@ -1,0 +1,108 @@
+﻿.specialist-container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    background-color: #fff;
+}
+
+/*БЛОК СПЕЦИАЛИСТОВ*/
+
+.specialists {
+    width: 100%;
+    padding: 60px 51px;
+    background-color: #fff;
+}
+
+.specialists-title {
+    margin: 0 0 40px;
+    color: #fff;
+    font-size: 48px;
+    font-weight: 400;
+    text-align: center;
+}
+
+/* Сетка: количество колонок подстраивается под ширину окна */
+.specialists-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, 330px);
+    gap: 24px;
+    justify-content: center;
+}
+
+.specialist-card {
+    position: relative;
+    width: 330px;
+    height: 470px;
+    overflow: hidden;
+    border: 2px solid #000; /* чёрная обводка 2 пункта */
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    flex-shrink: 0; /* не сжимается в сетке */
+}
+
+/* Фотография заполняет всю карточку */
+.specialist-photo {
+    position: absolute;
+    bottom: 0; /* прижать к низу */
+    left: 50%; /* сдвинуть на середину по горизонтали */
+    transform: translateX(-50%); /* компенсировать половину ширины — точное центрирование */
+    display: block;
+    z-index: 1;
+}
+
+/* Должность — верхняя часть, по центру */
+.specialist-position {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    padding: 16px 12px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 500;
+    color: #fff;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0));
+    z-index: 4;
+}
+
+/* ФИО — нижняя часть, текст по левому краю, абзац по центру */
+.specialist-name {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 56px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    padding: 0 12px;
+    z-index: 3;
+    box-sizing: border-box;
+    background: rgba(109, 109, 109, 0.51);
+    color: #fff;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+    /* Обёртка для центрирования абзаца ФИО по центру карточки 
+.specialist-name span {
+    display: block;
+    max-width: 90%;
+    margin: 0 auto; 
+    text-align: left; 
+}*/
+
+/* background-name 
+.specialist-background-name {
+    position: absolute;
+    width: 338px;
+    height: 56px;
+    left: 0; 
+    right: 0;
+    bottom: 0;
+    background: rgba(109, 109, 109, 0.51);
+    z-index: 2;
+}*/
+
+

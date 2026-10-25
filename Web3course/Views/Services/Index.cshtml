@@ -1,0 +1,61 @@
+﻿@{
+	ViewData["Title"] = "Здоровье";
+}
+
+<div class="service-container">
+
+	<section class="services" id="Services">
+
+		<div class="services-grid">
+			<a asp-controller="Services" asp-action="NeurologyInfo" class="service-card">
+				@* <img src="/img/doctor_1(F).png" alt="Неврология" class="service-photo"> *@
+				<div class="service-position">Неврология</div>
+				<div class="service-name">
+					<ul>
+						<li>Иглорефлексотерапия</li>
+						<li>Лечебные блокады</li>
+						<li>Плазмотерапия</li>
+					</ul>
+				</div>
+			</a>
+
+			<a asp-controller="Services" asp-action="GynecologyInfo" class="service-card">
+				@* <img src="/img/doctor_2(F).png" alt="Гинекология" class="service-photo"> *@
+				<div class="service-position">Гинекология</div>
+				<div class="service-name">
+					<ul>
+						<li>Гинекологические манипуляции</li>
+						<li>Кольпоскопия</li>
+						<li>УЗИ в гинекологии</li>
+						<li>Маммография</li>
+					</ul>
+				</div>
+			</a>
+
+			<a asp-controller="Services" asp-action="SurgeryInfo" class="service-card">
+				@* <img src="/img/doctor_3(F).png" alt="Хирургия" class="service-photo"> *@
+				<div class="service-position">Хирургия</div>
+				<div class="service-name">
+					<ul>
+						<li>Лазерная хирургия</li>
+						<li>Лазерное удаление новообразований</li>
+					</ul>
+				</div>
+			</a>
+
+			<a asp-controller="Services" asp-action="PediatricSurgeryInfo" class="service-card">
+				@* <img src="/img/doctor_4(F).png" alt="Детская хирургия" class="service-photo"> *@
+				<div class="service-position">Детская хирургия</div>
+				<div class="service-name">
+					<ul>
+						<li>Первичная консультация</li>
+						<li>Повторная консультация</li>
+					</ul>
+				</div>
+			</a>
+
+		</div>
+
+	</section>
+
+</div>

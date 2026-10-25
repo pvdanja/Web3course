@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36930.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Web3course", "Web3course\Web3course.csproj", "{85272E30-976A-4749-AEA7-45EA34ADFD27}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{85272E30-976A-4749-AEA7-45EA34ADFD27}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{85272E30-976A-4749-AEA7-45EA34ADFD27}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{85272E30-976A-4749-AEA7-45EA34ADFD27}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{85272E30-976A-4749-AEA7-45EA34ADFD27}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {12931461-A73A-4B00-B5E5-8BC7AA0DF1FD}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,159 @@
+﻿.service-container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    background-color: #fff;
+}
+
+/*Блок Услуг*/
+
+.services {
+    width: 100%;
+    padding: 60px 51px;
+    background-color: #fff;
+}
+
+.services-title {
+    margin: 0 0 40px;
+    color: #fff;
+    font-size: 48px;
+    font-weight: 400;
+    text-align: center;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, 337px);
+    gap: 24px;
+    justify-content: center;
+}
+
+.service-card {
+    position: relative;
+    width: 337px;
+    height: 413px;
+    overflow: hidden;
+    border: 2px solid #000; 
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    flex-shrink: 0; 
+}
+
+
+/* Услуга */
+.service-position {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    padding: 60px 12px;
+    text-align: center;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 36px;
+    line-height: 44px;
+    color: #000000;
+    z-index: 4;
+}
+
+.service-name {
+    position: absolute;
+    left: 49px;
+    right: 49px;
+    top: 190px; 
+    font-family: 'Inter';
+    font-size: 20px;
+    line-height: 24px;
+    color: #687864;
+    z-index: 3;
+}
+
+    .service-name ul {
+        margin: 0;
+        padding-left: 20px;
+        list-style: disc;
+    }
+
+    .service-name li {
+        margin-bottom: 4px;
+    }
+
+/*Описание Услуги*/
+
+.service-info-container {
+    width: 1308px;
+    margin: 90px auto 40px;
+}
+
+.service-info-background {
+    position: relative;
+    width: 1308px;
+    height: 486px;
+    left: 0px;
+    top: 0px;
+    background: #687864;
+}
+
+.main-info {
+    position: absolute;
+    width: 618px;
+    height: 361px;
+    left: 50px;
+    top: 62px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 29px;
+    color: #FFFFFF;
+}
+
+.main-photo {
+    position: absolute;
+    width: 554px;
+    height: 361px;
+    right: 45px;
+    top: 62px;
+    overflow: hidden;
+}
+
+.main-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+}
+
+.head-other-info {
+    margin-top: 40px;
+    height: auto;
+    font-family: 'Inter';
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 39px;
+    color: #000;
+}
+
+.service-info {
+    margin-top: 20px;
+    padding-left: 20px;
+    font-family: 'Inter';
+    font-size: 20px;
+    line-height: 24px;
+    
+}
+
+.service-info ul {
+    margin: 0;
+    padding-left: 20px;
+    list-style: disc;
+}
+
+    .service-info li {
+        margin-bottom: 4px;
+        font-weight: 400;
+        color: #262626;
+    }
+

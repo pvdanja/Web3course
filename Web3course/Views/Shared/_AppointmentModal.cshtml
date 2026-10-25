@@ -1,0 +1,46 @@
+﻿<!-- Модальное окно записи -->
+<div class="modal-overlay" id="appointmentModal">
+    <div class="modal-window">
+        <button class="modal-close" id="modalClose" type="button">&times;</button>
+
+        <h2 class="modal-title">Запись на приём</h2>
+        <p class="modal-subtitle">Оставьте заявку — мы перезвоним в течение 15 минут</p>
+
+        <form class="modal-form" id="appointmentForm" novalidate>
+            <div class="form-group">
+                <label for="patientName">Ваше имя *</label>
+                <input type="text" id="patientName" name="name" placeholder="Иван Иванов">
+                <span class="form-error" id="errorName"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="patientPhone">Телефон *</label>
+                <input type="tel" id="patientPhone" name="phone" placeholder="+7 (999) 123-45-67">
+                <span class="form-error" id="errorPhone"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="patientService">Услуга</label>
+                <select id="patientService" name="service">
+                    <option value="Неврология">Неврология</option>
+                    <option value="Гинекология">Гинекология</option>
+                    <option value="Хирургия">Хирургия</option>
+                    <option value="Детская хирургия">Детская хирургия</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="patientDate">Желаемая дата</label>
+                <input type="date" id="patientDate" name="date">
+            </div>
+
+            <button type="submit" class="modal-submit">Записаться</button>
+        </form>
+
+        <div class="modal-success" id="modalSuccess">
+            <div class="success-icon">✅</div>
+            <h3>Спасибо за заявку!</h3>
+            <p id="successText">Мы перезвоним вам в ближайшее время.</p>
+        </div>
+    </div>
+</div>
