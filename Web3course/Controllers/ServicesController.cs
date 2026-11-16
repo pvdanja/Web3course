@@ -1,37 +1,66 @@
-﻿using Microsoft.AspNetCore.Http;
-using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
+using Web3course.Data;
+using Web3course.Models;
+using Web3course.Models.Dtos;
 
 namespace Web3course.Controllers
 {
-    public class ServicesController : Controller
+    [ApiController]
+    [Route("api/[controller]")]
+    public class ServicesController : ControllerBase
     {
-        public ActionResult Index()
+        private readonly ApplicationDbContext _context;
+
+        public ServicesController(ApplicationDbContext context)
         {
-            ViewData["Title"] = "Услуги";
-            return View();
+            _context = context;
         }
 
-        public ActionResult NeurologyInfo()
+        // GET: api/Services
+        [HttpGet]
+        public async Task<ActionResult<IEnumerable<ServiceDto>>> GetServices()
         {
-            ViewData["Title"] = "Неврология";
-            return View();
+            return await _context.Services
+                .Select(s => new ServiceDto
+                {
+                    Id = s.Id,
+                    Slug = s.Slug,
+                    Title = s.Title,
+                    Description = s.Description,
+                    Image = s.ImageUrl,
+                    Items = s.Items.Select(i => i.Text).ToList(),
+                    Methods = s.Methods.Select(m => m.Text).ToList()
+                })
+                .ToListAsync();
         }
 
-        public ActionResult GynecologyInfo()
+        // GET: api/Services/{slug}
+        [HttpGet("{slug}")]
+        public async Task<ActionResult<ServiceDto>> GetServiceBySlug(string slug)
         {
-            ViewData["Title"] = "Гинекология";
-            return View();
-        }
-        public ActionResult SurgeryInfo()
-        {
-            ViewData["Title"] = "Хирургия";
-            return View();
-        }
-        public ActionResult PediatricSurgeryInfo()
-        {
-            ViewData["Title"] = "Детская хирургия";
-            return View();
-        }
+            var service = await _context.Services
+                .Include(s => s.Items)
+                .Include(s => s.Methods)
+                .FirstOrDefaultAsync(s => s.Slug == slug);
 
+            if (service == null)
+            {
+                return NotFound();
+            }
+
+            var dto = new ServiceDto
+            {
+                Id = service.Id,
+                Slug = service.Slug,
+                Title = service.Title,
+                Description = service.Description,
+                Image = service.ImageUrl,
+                Items = service.Items.Select(i => i.Text).ToList(),
+                Methods = service.Methods.Select(m => m.Text).ToList()
+            };
+
+            return Ok(dto);
+        }
     }
 }

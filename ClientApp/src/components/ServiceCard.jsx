@@ -1,8 +1,9 @@
 import { Link } from 'react-router-dom';
 
-export default function ServiceCard({   }) {
+export default function ServiceCard({ service }) {
     return (
-        <Link to={`/services/${service.id}`} className="service-card">
+        // ServiceCard.jsx
+        <Link to={`/services/${service.slug}`} className="service-card">
             <div className="service-position">{service.title}</div>
             <div className="service-name">
                 <ul>

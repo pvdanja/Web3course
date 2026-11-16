@@ -1,10 +1,28 @@
 import { useParams } from 'react-router-dom';
-import { services } from '../data/mockData';
+import { useState, useEffect } from 'react';
 
-export default function ServiceInfoPage({ onBook }) { // <-- Добавили onBook сюда
+export default function ServiceInfoPage({ onBook }) {
     const { id } = useParams();
-    const service = services.find(s => s.id === id);
+    const [service, setService] = useState(null);
+    const [loading, setLoading] = useState(true);
 
+    useEffect(() => {
+        fetch(`/api/services/${id}`)
+            .then(response => {
+                if (!response.ok) throw new Error('Service not found');
+                return response.json();
+            })
+            .then(data => {
+                setService(data);
+                setLoading(false);
+            })
+            .catch(error => {
+                console.error('Error fetching service:', error);
+                setLoading(false);
+            });
+    }, [id]);
+
+    if (loading) return <div style={{ textAlign: 'center', marginTop: '50px', color: 'white' }}>Загрузка...</div>;
     if (!service) return <h2 style={{ textAlign: 'center', marginTop: '50px', color: 'white' }}>Услуга не найдена</h2>;
 
     return (
@@ -31,8 +49,7 @@ export default function ServiceInfoPage({ onBook }) { // <-- Добавили on
                         type="button"
                         className="appointment-btn"
                         onClick={() => {
-                            console.log('Кнопка нажата!');
-                            onBook(service.title);
+                            onBook(service);
                         }}
                     >
                         Записаться на приём

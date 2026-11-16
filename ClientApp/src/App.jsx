@@ -15,12 +15,12 @@ import './styles/specialist.css';
 import './styles/modal.css'; 
 
 function App() {
-  
+    
     const [isModalOpen, setIsModalOpen] = useState(false);
-    const [selectedService, setSelectedService] = useState('');
+    const [selectedService, setSelectedService] = useState(null);
 
-    const openModal = (serviceName = '') => {
-        setSelectedService(serviceName);
+    const openModal = (service = null) => {
+        setSelectedService(service);
         setIsModalOpen(true);
     };
 
@@ -31,7 +31,6 @@ function App() {
                 <main style={{ flex: 1 }}>
                     <Routes>
                         <Route path="/" element={<HomePage />} />
-                        {/*  */}
                         <Route path="/services" element={<ServicesPage onBook={openModal} />} />
                         <Route path="/services/:id" element={<ServiceInfoPage onBook={openModal} />} />
                         <Route path="/specialists" element={<SpecialistsPage />} />
@@ -39,7 +38,6 @@ function App() {
                 </main>
                 <Footer />
 
-                {/* модалка */}
                 <AppointmentModal
                     isOpen={isModalOpen}
                     onClose={() => setIsModalOpen(false)}

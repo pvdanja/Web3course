@@ -1,0 +1,125 @@
+<mxfile host="app.diagrams.net" agent="opencode" version="24.7.17" type="device">
+  <diagram id="usecase-health-client" name="Use Case — Здоровье (клиент)">
+    <mxGraphModel dx="1200" dy="900" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="boundary" value="Веб-приложение &quot;Здоровье&quot; (Клиентская часть)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;verticalAlign=top;align=center;fontSize=14;fontFamily=Arial;fontStyle=1;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="340" y="60" width="720" height="760" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc1" value="Просмотреть список медицинских услуг" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=12;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="380" y="100" width="250" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="uc2" value="Просмотреть детальную карточку услуги" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=12;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="380" y="175" width="250" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="uc3" value="Просмотреть список специалистов" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=12;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="380" y="250" width="250" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="uc4" value="Просмотреть информацию о враче" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=12;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="380" y="325" width="250" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="uc5" value="Зарегистрироваться / Авторизоваться" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=12;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="380" y="400" width="250" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="uc6" value="Выбрать специалиста для записи" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=12;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="380" y="475" width="250" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="uc7" value="Выбрать дату и время приёма" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=12;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="380" y="550" width="250" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="uc8" value="Записаться на приём" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=12;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="380" y="625" width="250" height="52" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc10" value="Просмотреть свои записи" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=12;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="740" y="300" width="250" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="uc11" value="Отменить запись" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=12;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="740" y="390" width="250" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="uc12" value="Редактировать данные профиля" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=12;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="740" y="480" width="250" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="uc13" value="Выйти из учётной записи" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=12;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="740" y="570" width="250" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="uc9" value="Подтвердить запись" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=12;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="740" y="660" width="250" height="52" as="geometry" />
+        </mxCell>
+
+        <mxCell id="actorGuest" value="" style="shape=umlActor;html=1;outlineConnect=0;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="50" y="90" width="40" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="actorGuestLbl" value="Незарегистрированный клиент (пациент)" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=12;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="78" y="156" width="175" height="52" as="geometry" />
+        </mxCell>
+
+        <mxCell id="actorClient" value="" style="shape=umlActor;html=1;outlineConnect=0;fillColor=#FFFFFF;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="50" y="560" width="40" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="actorClientLbl" value="Клиент (пациент)" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=12;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="78" y="626" width="175" height="34" as="geometry" />
+        </mxCell>
+
+        <mxCell id="genClientGuest" value="" style="endArrow=block;endFill=0;endSize=14;html=1;rounded=0;strokeColor=#000000;" edge="1" parent="1" source="actorClient" target="actorGuest">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="a-g-uc1" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" edge="1" parent="1" source="actorGuest" target="uc1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-g-uc2" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" edge="1" parent="1" source="actorGuest" target="uc2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-g-uc3" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" edge="1" parent="1" source="actorGuest" target="uc3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-g-uc4" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" edge="1" parent="1" source="actorGuest" target="uc4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-g-uc5" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" edge="1" parent="1" source="actorGuest" target="uc5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-g-uc6" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" edge="1" parent="1" source="actorGuest" target="uc6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-g-uc7" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" edge="1" parent="1" source="actorGuest" target="uc7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-g-uc8" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" edge="1" parent="1" source="actorGuest" target="uc8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="a-c-uc10" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" edge="1" parent="1" source="actorClient" target="uc10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-c-uc12" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" edge="1" parent="1" source="actorClient" target="uc12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-c-uc13" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" edge="1" parent="1" source="actorClient" target="uc13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a-c-uc8" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" edge="1" parent="1" source="actorClient" target="uc8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="rel-include" value="«include»" style="endArrow=open;endFill=0;endSize=12;dashed=1;html=1;rounded=0;strokeColor=#000000;fontSize=12;fontFamily=Arial;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="uc8" target="uc9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-extend" value="«extend»" style="endArrow=open;endFill=0;endSize=12;dashed=1;html=1;rounded=0;strokeColor=#000000;fontSize=12;fontFamily=Arial;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="uc11" target="uc10">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" x="42" y="0" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="caption" value="Рисунок 1 — Диаграмма вариантов использования клиентской части" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="340" y="850" width="720" height="30" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
