@@ -22,7 +22,7 @@ namespace Web3course.Data
                     Slug = "neurology",
                     Title = "Неврология",
                     Description = "Неврология — это раздел медицины, который занимается диагностикой, лечением и профилактикой заболеваний центральной и периферической нервной системы. Наши неврологи помогают пациентам справиться с болями, нарушением движения, головокружениями, проблемами со сном и многими другими состояниями, влияющими на качество жизни.",
-                    ImageUrl = "/img/nevrologia.png",
+                    ImageUrl = "/img/nevrologia.webp",
                     Items = new List<ServiceItem>
                     {
                         new ServiceItem { Text = "Иглорефлексотерапия" },
@@ -44,7 +44,7 @@ namespace Web3course.Data
                     Slug = "gynecology",
                     Title = "Гинекология",
                     Description = "Гинекология — это раздел медицины, который занимается диагностикой, лечением и профилактикой заболеваний женской репродуктивной системы. Наши гинекологи помогают сохранить женское здоровье на всех этапах жизни: от подросткового возраста до менопаузы, а также сопровождают беременность и решают вопросы планирования семьи.",
-                    ImageUrl = "/img/gynecology.jpg",
+                    ImageUrl = "/img/gynecology.webp",
                     Items = new List<ServiceItem>
                     {
                         new ServiceItem { Text = "Гинекологические манипуляции" },
@@ -70,7 +70,7 @@ namespace Web3course.Data
                     Slug = "surgery",
                     Title = "Хирургия",
                     Description = "Хирургия — это раздел медицины, который занимается диагностикой и оперативным лечением заболеваний, травм и деформаций различных органов и тканей. Наши хирурги выполняют как плановые, так и экстренные вмешательства, используя современное оборудование и малоинвазивные методики, которые сокращают сроки восстановления и минимизируют риск осложнений.",
-                    ImageUrl = "/img/surgery.png",
+                    ImageUrl = "/img/surgery.webp",
                     Items = new List<ServiceItem>
                     {
                         new ServiceItem { Text = "Лазерная хирургия" },
@@ -92,7 +92,7 @@ namespace Web3course.Data
                     Slug = "pediatric-surgery",
                     Title = "Детская хирургия",
                     Description = "Детская хирургия — это раздел медицины, который занимается диагностикой и оперативным лечением заболеваний, травм и пороков развития у детей от рождения до 18 лет. Детский хирург учитывает анатомические и физиологические особенности растущего организма, поэтому лечение проходит в щадящем режиме с максимальным сохранением тканей и минимальным стрессом для ребёнка.",
-                    ImageUrl = "/img/pediatricSurgery.png",
+                    ImageUrl = "/img/pediatricSurgery.webp",
                     Items = new List<ServiceItem>
                     {
                         new ServiceItem { Text = "Первичная консультация" },
@@ -115,12 +115,12 @@ namespace Web3course.Data
 
             var doctors = new List<Doctor>
             {
-                new Doctor { FullName = "Иванов Дмитрий Сергеевич", Specialization = "Врач-терапевт", PhotoUrl = "/img/doctor_1(F).png" },
-                new Doctor { FullName = "Федорова Анна Игоревна", Specialization = "Врач-кардиолог", PhotoUrl = "/img/doctor_2(F).png" },
-                new Doctor { FullName = "Петрова Елена Михайловна", Specialization = "Врач-невролог", PhotoUrl = "/img/doctor_3(F).png" },
-                new Doctor { FullName = "Смирнов Алексей Владимирович", Specialization = "Врач-педиатр", PhotoUrl = "/img/doctor_4(F).png" },
-                new Doctor { FullName = "Смирнов Олег Владимирович", Specialization = "Врач-хирург", PhotoUrl = "/img/spec5.jpg" },
-                new Doctor { FullName = "Фёдорова Ольга Николаевна", Specialization = "Врач-офтальмолог", PhotoUrl = "/img/spec6.jpg" }
+                new Doctor { FullName = "Иванов Дмитрий Сергеевич", Specialization = "Врач-терапевт", PhotoUrl = "/img/doctor_1(F).webp" },
+                new Doctor { FullName = "Федорова Анна Игоревна", Specialization = "Врач-кардиолог", PhotoUrl = "/img/doctor_2(F).webp" },
+                new Doctor { FullName = "Петрова Елена Михайловна", Specialization = "Врач-невролог", PhotoUrl = "/img/doctor_3(F).webp" },
+                new Doctor { FullName = "Смирнов Алексей Владимирович", Specialization = "Врач-педиатр", PhotoUrl = "/img/doctor_4(F).webp" },
+                new Doctor { FullName = "Смирнов Олег Владимирович", Specialization = "Врач-хирург", PhotoUrl = "/img/spec5.webp" },
+                new Doctor { FullName = "Фёдорова Ольга Николаевна", Specialization = "Врач-офтальмолог", PhotoUrl = "/img/spec6.webp" }
             };
 
             context.Doctors.AddRange(doctors);

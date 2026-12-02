@@ -1,0 +1,6 @@
+# SPA клиники «Здоровье»
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: http://localhost:5173/sitemap.xml

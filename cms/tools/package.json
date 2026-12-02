@@ -1,0 +1,12 @@
+{
+  "name": "zdorovie-cms-tools",
+  "private": true,
+  "type": "module",
+  "description": "Служебные скрипты для работы № 9–10: скриншоты админки WordPress.",
+  "scripts": {
+    "shots": "node admin-shots.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.49.0"
+  }
+}

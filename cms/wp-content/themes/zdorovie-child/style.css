@@ -1,0 +1,12 @@
+/*
+Theme Name: Здоровье — дочерняя тема Astra
+Template: astra
+Author: Web3course
+Description: Дочерняя тема клиники «Здоровье». Ручная доработка к работе № 10: свой тип записи «Врач», поле «Специализация» без сторонних плагинов, шорткоды для вывода услуг и врачей, собственный шаблон карточки врача.
+Version: 1.0.0
+Requires at least: 6.4
+Requires PHP: 8.0
+Text Domain: zdorovie-child
+*/
+
+/* Общие стили темы лежат в assets/css/zdorovie.css */

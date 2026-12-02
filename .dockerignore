@@ -1,0 +1,25 @@
+# Контекст сборки Docker — корень репозитория, поэтому лишнее исключаем.
+
+# git и служебные папки
+.git
+.gitignore
+.vs
+.vscode
+.idea
+
+# .NET артефакты
+**/bin
+**/obj
+**/*.user
+
+# Node
+**/node_modules
+**/dist
+
+# то, что не нужно образу
+cms
+docs
+Web3course.Tests
+**/*.md
+Read.txt
+*.drawio

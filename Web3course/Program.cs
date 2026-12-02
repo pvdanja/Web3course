@@ -12,10 +12,18 @@ builder.Services.AddDbContext<ApplicationDbContext>(options =>
 
 var app = builder.Build();
 
-// Seed the database
+// Готовим базу при старте: применяем миграции и заполняем справочники.
+// Нужно для запуска «с нуля» в Docker — схема создаётся без ручных команд.
 using (var scope = app.Services.CreateScope())
 {
     var services = scope.ServiceProvider.GetRequiredService<ApplicationDbContext>();
+
+    // В тестах провайдер InMemory (не реляционный) — миграции там не нужны.
+    if (services.Database.IsRelational())
+    {
+        services.Database.Migrate();
+    }
+
     DbInitializer.Initialize(services);
 }
 
@@ -41,3 +49,6 @@ app.MapControllerRoute(
 app.MapFallbackToFile("index.html");
 
 app.Run();
+
+// Нужен для тестов: WebApplicationFactory<Program> обращается к классу точки входа.
+public partial class Program { }

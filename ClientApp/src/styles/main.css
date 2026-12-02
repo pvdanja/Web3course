@@ -1,4 +1,4 @@
-﻿/* =========================
+/* =========================
 ОСНОВНЫЕ СТИЛИ
 ========================= */
 
@@ -104,7 +104,7 @@ a {
     align-items: center;
     justify-content: center;
     border-bottom: 6px solid #8fc1e3;
-    background-image: linear-gradient( rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2) ), url("/img/Back.jpg");
+    background-image: linear-gradient( rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2) ), url("/img/Back.webp");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -176,7 +176,7 @@ a {
     grid-template-rows: 1fr 1fr;
     gap: 10px;
     padding: 40px 22px;
-    background-color: #9a9a9a;
+    background-color: #6b6b6b;
     flex-shrink: 0; 
 }
 

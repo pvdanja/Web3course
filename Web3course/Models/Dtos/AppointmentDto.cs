@@ -5,6 +5,9 @@ namespace Web3course.Models.Dtos
 {
     public class AppointmentDto
     {
+        [JsonPropertyName("id")]
+        public int Id { get; set; }
+
         [JsonPropertyName("name")]
         public string Name { get; set; } = string.Empty;
 

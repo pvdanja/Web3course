@@ -1,0 +1,346 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="f32e81b3-4c06-44d4-b0eb-48933d3928be" name="pvdan@DANIL 2026-11-29 19:03:41" runUser="DANIL\pvdan" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-11-29T19:03:41.8260901+03:00" queuing="2026-11-29T19:03:41.8260905+03:00" start="2026-11-29T19:03:41.3223989+03:00" finish="2026-11-29T19:03:42.6159333+03:00" />
+  <TestSettings name="default" id="d1ef69e4-dd1b-4c7f-9bf6-62538e404cac">
+    <Deployment runDeploymentRoot="pvdan_DANIL_2026-11-29_19_03_41" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="075679ba-624e-4ecf-9765-17dbaac850a4" testId="56398a50-85a7-73c9-deac-e32604dccc3c" testName="Web3course.Tests.AppointmentValidatorTests.NameWithDigits_ReturnsError" computerName="DANIL" duration="00:00:00.0088222" startTime="2026-11-29T19:03:41.7732120+03:00" endTime="2026-11-29T19:03:41.7732331+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="075679ba-624e-4ecf-9765-17dbaac850a4" />
+    <UnitTestResult executionId="049d62e7-c3eb-4a41-a4e7-24d6a5497bc9" testId="86d469a5-d615-b48f-cf9d-0bae80f00e3b" testName="Web3course.Tests.AppointmentValidatorTests.EmptyService_ReturnsError" computerName="DANIL" duration="00:00:00.0003770" startTime="2026-11-29T19:03:41.7764290+03:00" endTime="2026-11-29T19:03:41.7764292+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="049d62e7-c3eb-4a41-a4e7-24d6a5497bc9" />
+    <UnitTestResult executionId="6900195d-48e1-4c1d-b760-c75ef4d7c535" testId="63984135-c65e-ace3-f321-0f63718f3543" testName="Web3course.Tests.AppointmentsApiTests.CreatedAppointment_CanBeReadById" computerName="DANIL" duration="00:00:00.0053756" startTime="2026-11-29T19:03:42.5209204+03:00" endTime="2026-11-29T19:03:42.5209205+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6900195d-48e1-4c1d-b760-c75ef4d7c535">
+      <Output>
+        <ErrorInfo>
+          <Message>System.Net.Http.HttpRequestException : Response status code does not indicate success: 404 (Not Found).</Message>
+          <StackTrace>   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()&#xD;
+   at System.Net.Http.Json.HttpClientJsonExtensions.&lt;FromJsonAsyncCore&gt;g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)&#xD;
+   at Web3course.Tests.AppointmentsApiTests.CreatedAppointment_CanBeReadById() in H:\git\repos\Web3course\Web3course.Tests\AppointmentsApiTests.cs:line 131&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="d23607a7-6589-48df-a677-83561cbfdf24" testId="ba246121-9dab-2480-1c8f-399d99828b11" testName="Web3course.Tests.AppointmentsApiTests.GetAppointments_ReturnsList" computerName="DANIL" duration="00:00:00.0037643" startTime="2026-11-29T19:03:42.5371736+03:00" endTime="2026-11-29T19:03:42.5371738+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d23607a7-6589-48df-a677-83561cbfdf24">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Equal() Failure: Values differ&#xD;
+Expected: OK&#xD;
+Actual:   NotFound</Message>
+          <StackTrace>   at Web3course.Tests.AppointmentsApiTests.GetAppointments_ReturnsList() in H:\git\repos\Web3course\Web3course.Tests\AppointmentsApiTests.cs:line 144&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="c91eec3d-d8c7-4fb7-9f4f-6e6cdc3bba6d" testId="9cc801f4-76a3-6d3e-045f-581b13115c3d" testName="Web3course.Tests.AppointmentsApiTests.PostInvalidJson_Returns400" computerName="DANIL" duration="00:00:00.0095403" startTime="2026-11-29T19:03:42.5146128+03:00" endTime="2026-11-29T19:03:42.5146130+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c91eec3d-d8c7-4fb7-9f4f-6e6cdc3bba6d" />
+    <UnitTestResult executionId="3d192c05-205e-4ae8-afb6-11e4daef0bc0" testId="3978a235-fa8f-bfb9-92e4-dc2b69794f74" testName="Web3course.Tests.AppointmentValidatorTests.TodayDate_IsAllowed" computerName="DANIL" duration="00:00:00.0001548" startTime="2026-11-29T19:03:41.7769773+03:00" endTime="2026-11-29T19:03:41.7769774+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3d192c05-205e-4ae8-afb6-11e4daef0bc0" />
+    <UnitTestResult executionId="1db519b5-9fd3-490d-ba11-42d9f855a519" testId="8cabb5fc-66d6-0415-4206-05fbf3cd76e0" testName="Web3course.Tests.AppointmentValidatorTests.ValidRequest_HasNoErrors" computerName="DANIL" duration="00:00:00.0005878" startTime="2026-11-29T19:03:41.7772881+03:00" endTime="2026-11-29T19:03:41.7772882+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1db519b5-9fd3-490d-ba11-42d9f855a519" />
+    <UnitTestResult executionId="9c5b0fc2-7536-4538-8137-c21e10672690" testId="c137b5ce-33ec-3451-319f-39a94901f5fc" testName="Web3course.Tests.CatalogApiTests.GetServices_ReturnsSeededCatalog" computerName="DANIL" duration="00:00:00.0277325" startTime="2026-11-29T19:03:42.5536396+03:00" endTime="2026-11-29T19:03:42.5536397+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9c5b0fc2-7536-4538-8137-c21e10672690" />
+    <UnitTestResult executionId="75acc4c2-c8cc-4ef2-a603-421ba8ef5d4a" testId="19f9d0cb-90bb-5864-4137-6adc4b239fbf" testName="Web3course.Tests.AppointmentValidatorTests.PhoneWithFormatting_IsAllowed" computerName="DANIL" duration="00:00:00.0006221" startTime="2026-11-29T19:03:41.7768147+03:00" endTime="2026-11-29T19:03:41.7768148+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="75acc4c2-c8cc-4ef2-a603-421ba8ef5d4a" />
+    <UnitTestResult executionId="16b4474c-5dcf-4026-96a7-f4357343f37a" testId="8c43add5-1325-259d-c738-cdc538ffa319" testName="Web3course.Tests.AppointmentValidatorTests.PastDate_ReturnsError" computerName="DANIL" duration="00:00:00.0001124" startTime="2026-11-29T19:03:41.8018213+03:00" endTime="2026-11-29T19:03:41.8018213+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="16b4474c-5dcf-4026-96a7-f4357343f37a" />
+    <UnitTestResult executionId="e8d4e9db-9747-4195-afc6-3971c4049ff2" testId="7588a262-2124-85e7-a49c-836009f13b6b" testName="Web3course.Tests.AppointmentsApiTests.PostValidRequest_Returns201AndLocation" computerName="DANIL" duration="00:00:00.0056362" startTime="2026-11-29T19:03:42.5271226+03:00" endTime="2026-11-29T19:03:42.5271227+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e8d4e9db-9747-4195-afc6-3971c4049ff2">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Matches() Failure: Pattern not found in value&#xD;
+Regex: "/api/appointments/\\d+$"&#xD;
+Value: "http://localhost/api/Appointments?id=3"</Message>
+          <StackTrace>   at Web3course.Tests.AppointmentsApiTests.PostValidRequest_Returns201AndLocation() in H:\git\repos\Web3course\Web3course.Tests\AppointmentsApiTests.cs:line 48&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="1c9cf246-62e2-42db-babb-67af2950d44c" testId="6c9f1b6c-31ce-895c-eeef-77a8bba1fcc5" testName="Web3course.Tests.AppointmentValidatorTests.NameWithHyphen_IsAllowed" computerName="DANIL" duration="00:00:00.0000762" startTime="2026-11-29T19:03:41.8017917+03:00" endTime="2026-11-29T19:03:41.8017917+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1c9cf246-62e2-42db-babb-67af2950d44c" />
+    <UnitTestResult executionId="97763127-78fc-473a-bae3-a3ed3a91f6a7" testId="596ae00f-4c42-b854-a1bb-65014dded2dd" testName="Web3course.Tests.AppointmentValidatorTests.DateTooFarInFuture_ReturnsError" computerName="DANIL" duration="00:00:00.0001332" startTime="2026-11-29T19:03:41.8017151+03:00" endTime="2026-11-29T19:03:41.8017151+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="97763127-78fc-473a-bae3-a3ed3a91f6a7" />
+    <UnitTestResult executionId="1a6cd6c6-d531-4edd-94c0-86ecc2f6ad71" testId="5c4c6843-699e-1bc9-3dc8-5e394925c9b4" testName="Web3course.Tests.CatalogApiTests.GetServiceByUnknownSlug_ReturnsNotFound" computerName="DANIL" duration="00:00:00.0033194" startTime="2026-11-29T19:03:42.5574394+03:00" endTime="2026-11-29T19:03:42.5574398+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1a6cd6c6-d531-4edd-94c0-86ecc2f6ad71" />
+    <UnitTestResult executionId="2af357d9-3653-4315-af6e-aa74a0baf8c6" testId="f5383943-813a-17c7-f3c5-3b66666876e7" testName="Web3course.Tests.AppointmentValidatorTests.EmptyName_ReturnsError" computerName="DANIL" duration="00:00:00.0003118" startTime="2026-11-29T19:03:41.7767655+03:00" endTime="2026-11-29T19:03:41.7767657+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2af357d9-3653-4315-af6e-aa74a0baf8c6" />
+    <UnitTestResult executionId="34906882-857a-4aff-be34-1f73c4398edb" testId="4af962d9-f831-03b9-aa39-fc2477305136" testName="Web3course.Tests.CatalogApiTests.GetDoctors_ReturnsSixDoctorsWithFields" computerName="DANIL" duration="00:00:00.0203955" startTime="2026-11-29T19:03:42.5255517+03:00" endTime="2026-11-29T19:03:42.5255524+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="34906882-857a-4aff-be34-1f73c4398edb" />
+    <UnitTestResult executionId="87f1d501-3582-4615-bbbe-53c9ec000c9e" testId="2e60b44e-37e8-2b8d-e0c1-16433cb0d77a" testName="Web3course.Tests.AppointmentsApiTests.PostUnknownService_Returns404" computerName="DANIL" duration="00:00:00.0053102" startTime="2026-11-29T19:03:42.5436251+03:00" endTime="2026-11-29T19:03:42.5436254+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="87f1d501-3582-4615-bbbe-53c9ec000c9e">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Equal() Failure: Values differ&#xD;
+Expected: NotFound&#xD;
+Actual:   BadRequest</Message>
+          <StackTrace>   at Web3course.Tests.AppointmentsApiTests.PostUnknownService_Returns404() in H:\git\repos\Web3course\Web3course.Tests\AppointmentsApiTests.cs:line 112&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="29798faf-3440-4e87-88ee-22564f6b2d7b" testId="6d379868-34c9-3411-ed5e-888ec31d4e82" testName="Web3course.Tests.AppointmentsApiTests.PostShortPhone_Returns400" computerName="DANIL" duration="00:00:00.7392119" startTime="2026-11-29T19:03:42.5083026+03:00" endTime="2026-11-29T19:03:42.5083028+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="29798faf-3440-4e87-88ee-22564f6b2d7b">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Equal() Failure: Values differ&#xD;
+Expected: BadRequest&#xD;
+Actual:   Created</Message>
+          <StackTrace>   at Web3course.Tests.AppointmentsApiTests.PostShortPhone_Returns400() in H:\git\repos\Web3course\Web3course.Tests\AppointmentsApiTests.cs:line 80&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="4c934a7d-b71d-4688-9461-dcffc9a166c8" testId="165adac8-a104-6c25-80df-08da92dc26f6" testName="Web3course.Tests.CatalogApiTests.GetServiceBySlug_ReturnsFullCard" computerName="DANIL" duration="00:00:00.7371883" startTime="2026-11-29T19:03:42.5087449+03:00" endTime="2026-11-29T19:03:42.5087450+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4c934a7d-b71d-4688-9461-dcffc9a166c8">
+      <Output>
+        <ErrorInfo>
+          <Message>System.Net.Http.HttpRequestException : Response status code does not indicate success: 404 (Not Found).</Message>
+          <StackTrace>   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()&#xD;
+   at System.Net.Http.Json.HttpClientJsonExtensions.&lt;FromJsonAsyncCore&gt;g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)&#xD;
+   at Web3course.Tests.CatalogApiTests.GetServiceBySlug_ReturnsFullCard() in H:\git\repos\Web3course\Web3course.Tests\CatalogApiTests.cs:line 40&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="8e1fb8b5-7dbc-4de4-beb1-3f98675890b5" testId="28b99edb-8496-9e85-7140-b6250e4ff08f" testName="Web3course.Tests.AppointmentValidatorTests.PhoneWithTooManyDigits_ReturnsError" computerName="DANIL" duration="00:00:00.0001029" startTime="2026-11-29T19:03:41.8017544+03:00" endTime="2026-11-29T19:03:41.8017544+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8e1fb8b5-7dbc-4de4-beb1-3f98675890b5" />
+    <UnitTestResult executionId="2e5b5840-1ed3-4ff3-b714-608b4dbdca39" testId="427e45c3-bd3a-d70e-d5ac-1780099232de" testName="Web3course.Tests.AppointmentValidatorTests.PhoneWithNineDigits_ReturnsError" computerName="DANIL" duration="00:00:00.0001745" startTime="2026-11-29T19:03:41.8015366+03:00" endTime="2026-11-29T19:03:41.8015367+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2e5b5840-1ed3-4ff3-b714-608b4dbdca39" />
+    <UnitTestResult executionId="94099bef-2c48-4e38-bbfc-97784100ba42" testId="58517850-3c3c-7471-d1ec-51835e74bb54" testName="Web3course.Tests.AppointmentsApiTests.PostEmptyName_Returns400" computerName="DANIL" duration="00:00:00.0021961" startTime="2026-11-29T19:03:42.5328134+03:00" endTime="2026-11-29T19:03:42.5328136+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="94099bef-2c48-4e38-bbfc-97784100ba42">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Equal() Failure: Values differ&#xD;
+Expected: BadRequest&#xD;
+Actual:   Created</Message>
+          <StackTrace>   at Web3course.Tests.AppointmentsApiTests.PostEmptyName_Returns400() in H:\git\repos\Web3course\Web3course.Tests\AppointmentsApiTests.cs:line 64&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="556ee837-c512-4caa-83e7-82cc923bd0a1" testId="82917ec9-7e4c-9d85-539d-1d50619103a7" testName="Web3course.Tests.AppointmentValidatorTests.SeveralErrors_AreAllReported" computerName="DANIL" duration="00:00:00.0022347" startTime="2026-11-29T19:03:41.7770163+03:00" endTime="2026-11-29T19:03:41.7770164+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="556ee837-c512-4caa-83e7-82cc923bd0a1" />
+    <UnitTestResult executionId="7ee9fb42-43dc-4c7d-a776-11233ee27d15" testId="cabb4453-6ba0-ed15-8885-340865e288a8" testName="Web3course.Tests.AppointmentsApiTests.PostDateInPast_Returns400" computerName="DANIL" duration="00:00:00.0023200" startTime="2026-11-29T19:03:42.5298892+03:00" endTime="2026-11-29T19:03:42.5298893+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7ee9fb42-43dc-4c7d-a776-11233ee27d15">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Equal() Failure: Values differ&#xD;
+Expected: BadRequest&#xD;
+Actual:   Created</Message>
+          <StackTrace>   at Web3course.Tests.AppointmentsApiTests.PostDateInPast_Returns400() in H:\git\repos\Web3course\Web3course.Tests\AppointmentsApiTests.cs:line 96&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="Web3course.Tests.AppointmentsApiTests.PostInvalidJson_Returns400" storage="h:\git\repos\web3course\web3course.tests\bin\debug\net9.0\web3course.tests.dll" id="9cc801f4-76a3-6d3e-045f-581b13115c3d">
+      <Execution id="c91eec3d-d8c7-4fb7-9f4f-6e6cdc3bba6d" />
+      <TestMethod codeBase="H:\git\repos\Web3course\Web3course.Tests\bin\Debug\net9.0\Web3course.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Web3course.Tests.AppointmentsApiTests" name="PostInvalidJson_Returns400" />
+    </UnitTest>
+    <UnitTest name="Web3course.Tests.AppointmentsApiTests.PostEmptyName_Returns400" storage="h:\git\repos\web3course\web3course.tests\bin\debug\net9.0\web3course.tests.dll" id="58517850-3c3c-7471-d1ec-51835e74bb54">
+      <Execution id="94099bef-2c48-4e38-bbfc-97784100ba42" />
+      <TestMethod codeBase="H:\git\repos\Web3course\Web3course.Tests\bin\Debug\net9.0\Web3course.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Web3course.Tests.AppointmentsApiTests" name="PostEmptyName_Returns400" />
+    </UnitTest>
+    <UnitTest name="Web3course.Tests.CatalogApiTests.GetServiceBySlug_ReturnsFullCard" storage="h:\git\repos\web3course\web3course.tests\bin\debug\net9.0\web3course.tests.dll" id="165adac8-a104-6c25-80df-08da92dc26f6">
+      <Execution id="4c934a7d-b71d-4688-9461-dcffc9a166c8" />
+      <TestMethod codeBase="H:\git\repos\Web3course\Web3course.Tests\bin\Debug\net9.0\Web3course.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Web3course.Tests.CatalogApiTests" name="GetServiceBySlug_ReturnsFullCard" />
+    </UnitTest>
+    <UnitTest name="Web3course.Tests.AppointmentValidatorTests.EmptyService_ReturnsError" storage="h:\git\repos\web3course\web3course.tests\bin\debug\net9.0\web3course.tests.dll" id="86d469a5-d615-b48f-cf9d-0bae80f00e3b">
+      <Execution id="049d62e7-c3eb-4a41-a4e7-24d6a5497bc9" />
+      <TestMethod codeBase="H:\git\repos\Web3course\Web3course.Tests\bin\Debug\net9.0\Web3course.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Web3course.Tests.AppointmentValidatorTests" name="EmptyService_ReturnsError" />
+    </UnitTest>
+    <UnitTest name="Web3course.Tests.AppointmentValidatorTests.PhoneWithTooManyDigits_ReturnsError" storage="h:\git\repos\web3course\web3course.tests\bin\debug\net9.0\web3course.tests.dll" id="28b99edb-8496-9e85-7140-b6250e4ff08f">
+      <Execution id="8e1fb8b5-7dbc-4de4-beb1-3f98675890b5" />
+      <TestMethod codeBase="H:\git\repos\Web3course\Web3course.Tests\bin\Debug\net9.0\Web3course.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Web3course.Tests.AppointmentValidatorTests" name="PhoneWithTooManyDigits_ReturnsError" />
+    </UnitTest>
+    <UnitTest name="Web3course.Tests.CatalogApiTests.GetServiceByUnknownSlug_ReturnsNotFound" storage="h:\git\repos\web3course\web3course.tests\bin\debug\net9.0\web3course.tests.dll" id="5c4c6843-699e-1bc9-3dc8-5e394925c9b4">
+      <Execution id="1a6cd6c6-d531-4edd-94c0-86ecc2f6ad71" />
+      <TestMethod codeBase="H:\git\repos\Web3course\Web3course.Tests\bin\Debug\net9.0\Web3course.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Web3course.Tests.CatalogApiTests" name="GetServiceByUnknownSlug_ReturnsNotFound" />
+    </UnitTest>
+    <UnitTest name="Web3course.Tests.AppointmentValidatorTests.NameWithDigits_ReturnsError" storage="h:\git\repos\web3course\web3course.tests\bin\debug\net9.0\web3course.tests.dll" id="56398a50-85a7-73c9-deac-e32604dccc3c">
+      <Execution id="075679ba-624e-4ecf-9765-17dbaac850a4" />
+      <TestMethod codeBase="H:\git\repos\Web3course\Web3course.Tests\bin\Debug\net9.0\Web3course.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Web3course.Tests.AppointmentValidatorTests" name="NameWithDigits_ReturnsError" />
+    </UnitTest>
+    <UnitTest name="Web3course.Tests.AppointmentsApiTests.PostValidRequest_Returns201AndLocation" storage="h:\git\repos\web3course\web3course.tests\bin\debug\net9.0\web3course.tests.dll" id="7588a262-2124-85e7-a49c-836009f13b6b">
+      <Execution id="e8d4e9db-9747-4195-afc6-3971c4049ff2" />
+      <TestMethod codeBase="H:\git\repos\Web3course\Web3course.Tests\bin\Debug\net9.0\Web3course.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Web3course.Tests.AppointmentsApiTests" name="PostValidRequest_Returns201AndLocation" />
+    </UnitTest>
+    <UnitTest name="Web3course.Tests.AppointmentValidatorTests.DateTooFarInFuture_ReturnsError" storage="h:\git\repos\web3course\web3course.tests\bin\debug\net9.0\web3course.tests.dll" id="596ae00f-4c42-b854-a1bb-65014dded2dd">
+      <Execution id="97763127-78fc-473a-bae3-a3ed3a91f6a7" />
+      <TestMethod codeBase="H:\git\repos\Web3course\Web3course.Tests\bin\Debug\net9.0\Web3course.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Web3course.Tests.AppointmentValidatorTests" name="DateTooFarInFuture_ReturnsError" />
+    </UnitTest>
+    <UnitTest name="Web3course.Tests.AppointmentsApiTests.CreatedAppointment_CanBeReadById" storage="h:\git\repos\web3course\web3course.tests\bin\debug\net9.0\web3course.tests.dll" id="63984135-c65e-ace3-f321-0f63718f3543">
+      <Execution id="6900195d-48e1-4c1d-b760-c75ef4d7c535" />
+      <TestMethod codeBase="H:\git\repos\Web3course\Web3course.Tests\bin\Debug\net9.0\Web3course.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Web3course.Tests.AppointmentsApiTests" name="CreatedAppointment_CanBeReadById" />
+    </UnitTest>
+    <UnitTest name="Web3course.Tests.AppointmentValidatorTests.EmptyName_ReturnsError" storage="h:\git\repos\web3course\web3course.tests\bin\debug\net9.0\web3course.tests.dll" id="f5383943-813a-17c7-f3c5-3b66666876e7">
+      <Execution id="2af357d9-3653-4315-af6e-aa74a0baf8c6" />
+      <TestMethod codeBase="H:\git\repos\Web3course\Web3course.Tests\bin\Debug\net9.0\Web3course.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Web3course.Tests.AppointmentValidatorTests" name="EmptyName_ReturnsError" />
+    </UnitTest>
+    <UnitTest name="Web3course.Tests.AppointmentsApiTests.PostUnknownService_Returns404" storage="h:\git\repos\web3course\web3course.tests\bin\debug\net9.0\web3course.tests.dll" id="2e60b44e-37e8-2b8d-e0c1-16433cb0d77a">
+      <Execution id="87f1d501-3582-4615-bbbe-53c9ec000c9e" />
+      <TestMethod codeBase="H:\git\repos\Web3course\Web3course.Tests\bin\Debug\net9.0\Web3course.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Web3course.Tests.AppointmentsApiTests" name="PostUnknownService_Returns404" />
+    </UnitTest>
+    <UnitTest name="Web3course.Tests.AppointmentValidatorTests.PhoneWithFormatting_IsAllowed" storage="h:\git\repos\web3course\web3course.tests\bin\debug\net9.0\web3course.tests.dll" id="19f9d0cb-90bb-5864-4137-6adc4b239fbf">
+      <Execution id="75acc4c2-c8cc-4ef2-a603-421ba8ef5d4a" />
+      <TestMethod codeBase="H:\git\repos\Web3course\Web3course.Tests\bin\Debug\net9.0\Web3course.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Web3course.Tests.AppointmentValidatorTests" name="PhoneWithFormatting_IsAllowed" />
+    </UnitTest>
+    <UnitTest name="Web3course.Tests.AppointmentsApiTests.GetAppointments_ReturnsList" storage="h:\git\repos\web3course\web3course.tests\bin\debug\net9.0\web3course.tests.dll" id="ba246121-9dab-2480-1c8f-399d99828b11">
+      <Execution id="d23607a7-6589-48df-a677-83561cbfdf24" />
+      <TestMethod codeBase="H:\git\repos\Web3course\Web3course.Tests\bin\Debug\net9.0\Web3course.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Web3course.Tests.AppointmentsApiTests" name="GetAppointments_ReturnsList" />
+    </UnitTest>
+    <UnitTest name="Web3course.Tests.CatalogApiTests.GetDoctors_ReturnsSixDoctorsWithFields" storage="h:\git\repos\web3course\web3course.tests\bin\debug\net9.0\web3course.tests.dll" id="4af962d9-f831-03b9-aa39-fc2477305136">
+      <Execution id="34906882-857a-4aff-be34-1f73c4398edb" />
+      <TestMethod codeBase="H:\git\repos\Web3course\Web3course.Tests\bin\Debug\net9.0\Web3course.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Web3course.Tests.CatalogApiTests" name="GetDoctors_ReturnsSixDoctorsWithFields" />
+    </UnitTest>
+    <UnitTest name="Web3course.Tests.AppointmentValidatorTests.PastDate_ReturnsError" storage="h:\git\repos\web3course\web3course.tests\bin\debug\net9.0\web3course.tests.dll" id="8c43add5-1325-259d-c738-cdc538ffa319">
+      <Execution id="16b4474c-5dcf-4026-96a7-f4357343f37a" />
+      <TestMethod codeBase="H:\git\repos\Web3course\Web3course.Tests\bin\Debug\net9.0\Web3course.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Web3course.Tests.AppointmentValidatorTests" name="PastDate_ReturnsError" />
+    </UnitTest>
+    <UnitTest name="Web3course.Tests.AppointmentValidatorTests.PhoneWithNineDigits_ReturnsError" storage="h:\git\repos\web3course\web3course.tests\bin\debug\net9.0\web3course.tests.dll" id="427e45c3-bd3a-d70e-d5ac-1780099232de">
+      <Execution id="2e5b5840-1ed3-4ff3-b714-608b4dbdca39" />
+      <TestMethod codeBase="H:\git\repos\Web3course\Web3course.Tests\bin\Debug\net9.0\Web3course.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Web3course.Tests.AppointmentValidatorTests" name="PhoneWithNineDigits_ReturnsError" />
+    </UnitTest>
+    <UnitTest name="Web3course.Tests.AppointmentValidatorTests.ValidRequest_HasNoErrors" storage="h:\git\repos\web3course\web3course.tests\bin\debug\net9.0\web3course.tests.dll" id="8cabb5fc-66d6-0415-4206-05fbf3cd76e0">
+      <Execution id="1db519b5-9fd3-490d-ba11-42d9f855a519" />
+      <TestMethod codeBase="H:\git\repos\Web3course\Web3course.Tests\bin\Debug\net9.0\Web3course.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Web3course.Tests.AppointmentValidatorTests" name="ValidRequest_HasNoErrors" />
+    </UnitTest>
+    <UnitTest name="Web3course.Tests.AppointmentsApiTests.PostShortPhone_Returns400" storage="h:\git\repos\web3course\web3course.tests\bin\debug\net9.0\web3course.tests.dll" id="6d379868-34c9-3411-ed5e-888ec31d4e82">
+      <Execution id="29798faf-3440-4e87-88ee-22564f6b2d7b" />
+      <TestMethod codeBase="H:\git\repos\Web3course\Web3course.Tests\bin\Debug\net9.0\Web3course.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Web3course.Tests.AppointmentsApiTests" name="PostShortPhone_Returns400" />
+    </UnitTest>
+    <UnitTest name="Web3course.Tests.AppointmentsApiTests.PostDateInPast_Returns400" storage="h:\git\repos\web3course\web3course.tests\bin\debug\net9.0\web3course.tests.dll" id="cabb4453-6ba0-ed15-8885-340865e288a8">
+      <Execution id="7ee9fb42-43dc-4c7d-a776-11233ee27d15" />
+      <TestMethod codeBase="H:\git\repos\Web3course\Web3course.Tests\bin\Debug\net9.0\Web3course.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Web3course.Tests.AppointmentsApiTests" name="PostDateInPast_Returns400" />
+    </UnitTest>
+    <UnitTest name="Web3course.Tests.CatalogApiTests.GetServices_ReturnsSeededCatalog" storage="h:\git\repos\web3course\web3course.tests\bin\debug\net9.0\web3course.tests.dll" id="c137b5ce-33ec-3451-319f-39a94901f5fc">
+      <Execution id="9c5b0fc2-7536-4538-8137-c21e10672690" />
+      <TestMethod codeBase="H:\git\repos\Web3course\Web3course.Tests\bin\Debug\net9.0\Web3course.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Web3course.Tests.CatalogApiTests" name="GetServices_ReturnsSeededCatalog" />
+    </UnitTest>
+    <UnitTest name="Web3course.Tests.AppointmentValidatorTests.SeveralErrors_AreAllReported" storage="h:\git\repos\web3course\web3course.tests\bin\debug\net9.0\web3course.tests.dll" id="82917ec9-7e4c-9d85-539d-1d50619103a7">
+      <Execution id="556ee837-c512-4caa-83e7-82cc923bd0a1" />
+      <TestMethod codeBase="H:\git\repos\Web3course\Web3course.Tests\bin\Debug\net9.0\Web3course.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Web3course.Tests.AppointmentValidatorTests" name="SeveralErrors_AreAllReported" />
+    </UnitTest>
+    <UnitTest name="Web3course.Tests.AppointmentValidatorTests.TodayDate_IsAllowed" storage="h:\git\repos\web3course\web3course.tests\bin\debug\net9.0\web3course.tests.dll" id="3978a235-fa8f-bfb9-92e4-dc2b69794f74">
+      <Execution id="3d192c05-205e-4ae8-afb6-11e4daef0bc0" />
+      <TestMethod codeBase="H:\git\repos\Web3course\Web3course.Tests\bin\Debug\net9.0\Web3course.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Web3course.Tests.AppointmentValidatorTests" name="TodayDate_IsAllowed" />
+    </UnitTest>
+    <UnitTest name="Web3course.Tests.AppointmentValidatorTests.NameWithHyphen_IsAllowed" storage="h:\git\repos\web3course\web3course.tests\bin\debug\net9.0\web3course.tests.dll" id="6c9f1b6c-31ce-895c-eeef-77a8bba1fcc5">
+      <Execution id="1c9cf246-62e2-42db-babb-67af2950d44c" />
+      <TestMethod codeBase="H:\git\repos\Web3course\Web3course.Tests\bin\Debug\net9.0\Web3course.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Web3course.Tests.AppointmentValidatorTests" name="NameWithHyphen_IsAllowed" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="56398a50-85a7-73c9-deac-e32604dccc3c" executionId="075679ba-624e-4ecf-9765-17dbaac850a4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="86d469a5-d615-b48f-cf9d-0bae80f00e3b" executionId="049d62e7-c3eb-4a41-a4e7-24d6a5497bc9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="63984135-c65e-ace3-f321-0f63718f3543" executionId="6900195d-48e1-4c1d-b760-c75ef4d7c535" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ba246121-9dab-2480-1c8f-399d99828b11" executionId="d23607a7-6589-48df-a677-83561cbfdf24" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9cc801f4-76a3-6d3e-045f-581b13115c3d" executionId="c91eec3d-d8c7-4fb7-9f4f-6e6cdc3bba6d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3978a235-fa8f-bfb9-92e4-dc2b69794f74" executionId="3d192c05-205e-4ae8-afb6-11e4daef0bc0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8cabb5fc-66d6-0415-4206-05fbf3cd76e0" executionId="1db519b5-9fd3-490d-ba11-42d9f855a519" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c137b5ce-33ec-3451-319f-39a94901f5fc" executionId="9c5b0fc2-7536-4538-8137-c21e10672690" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="19f9d0cb-90bb-5864-4137-6adc4b239fbf" executionId="75acc4c2-c8cc-4ef2-a603-421ba8ef5d4a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8c43add5-1325-259d-c738-cdc538ffa319" executionId="16b4474c-5dcf-4026-96a7-f4357343f37a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7588a262-2124-85e7-a49c-836009f13b6b" executionId="e8d4e9db-9747-4195-afc6-3971c4049ff2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6c9f1b6c-31ce-895c-eeef-77a8bba1fcc5" executionId="1c9cf246-62e2-42db-babb-67af2950d44c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="596ae00f-4c42-b854-a1bb-65014dded2dd" executionId="97763127-78fc-473a-bae3-a3ed3a91f6a7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5c4c6843-699e-1bc9-3dc8-5e394925c9b4" executionId="1a6cd6c6-d531-4edd-94c0-86ecc2f6ad71" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f5383943-813a-17c7-f3c5-3b66666876e7" executionId="2af357d9-3653-4315-af6e-aa74a0baf8c6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4af962d9-f831-03b9-aa39-fc2477305136" executionId="34906882-857a-4aff-be34-1f73c4398edb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2e60b44e-37e8-2b8d-e0c1-16433cb0d77a" executionId="87f1d501-3582-4615-bbbe-53c9ec000c9e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6d379868-34c9-3411-ed5e-888ec31d4e82" executionId="29798faf-3440-4e87-88ee-22564f6b2d7b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="165adac8-a104-6c25-80df-08da92dc26f6" executionId="4c934a7d-b71d-4688-9461-dcffc9a166c8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="28b99edb-8496-9e85-7140-b6250e4ff08f" executionId="8e1fb8b5-7dbc-4de4-beb1-3f98675890b5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="427e45c3-bd3a-d70e-d5ac-1780099232de" executionId="2e5b5840-1ed3-4ff3-b714-608b4dbdca39" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="58517850-3c3c-7471-d1ec-51835e74bb54" executionId="94099bef-2c48-4e38-bbfc-97784100ba42" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="82917ec9-7e4c-9d85-539d-1d50619103a7" executionId="556ee837-c512-4caa-83e7-82cc923bd0a1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cabb4453-6ba0-ed15-8885-340865e288a8" executionId="7ee9fb42-43dc-4c7d-a776-11233ee27d15" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Список результатов" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="Все загруженные результаты" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Failed">
+    <Counters total="24" executed="24" passed="16" failed="8" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.8.2+699d445a1a (64-bit .NET 9.0.13)&#xD;
+[xUnit.net 00:00:00.06]   Discovering: Web3course.Tests&#xD;
+[xUnit.net 00:00:00.09]   Discovered:  Web3course.Tests&#xD;
+[xUnit.net 00:00:00.09]   Starting:    Web3course.Tests&#xD;
+info: Microsoft.EntityFrameworkCore.Update[30100]&#xD;
+      Saved 50 entities to in-memory store.&#xD;
+info: Microsoft.EntityFrameworkCore.Update[30100]&#xD;
+      Saved 50 entities to in-memory store.&#xD;
+warn: Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware[3]&#xD;
+      Failed to determine the https port for redirect.&#xD;
+warn: Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware[3]&#xD;
+      Failed to determine the https port for redirect.&#xD;
+info: Microsoft.EntityFrameworkCore.Update[30100]&#xD;
+      Saved 1 entities to in-memory store.&#xD;
+[xUnit.net 00:00:00.87]       Assert.Equal() Failure: Values differ&#xD;
+[xUnit.net 00:00:00.87]       Expected: BadRequest&#xD;
+[xUnit.net 00:00:00.87]       Actual:   Created&#xD;
+[xUnit.net 00:00:00.87]       Stack Trace:&#xD;
+[xUnit.net 00:00:00.87]         H:\git\repos\Web3course\Web3course.Tests\AppointmentsApiTests.cs(80,0): at Web3course.Tests.AppointmentsApiTests.PostShortPhone_Returns400()&#xD;
+[xUnit.net 00:00:00.87]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:00.87]       System.Net.Http.HttpRequestException : Response status code does not indicate success: 404 (Not Found).&#xD;
+[xUnit.net 00:00:00.87]       Stack Trace:&#xD;
+[xUnit.net 00:00:00.87]            at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()&#xD;
+[xUnit.net 00:00:00.87]            at System.Net.Http.Json.HttpClientJsonExtensions.&lt;FromJsonAsyncCore&gt;g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:00.87]         H:\git\repos\Web3course\Web3course.Tests\CatalogApiTests.cs(40,0): at Web3course.Tests.CatalogApiTests.GetServiceBySlug_ReturnsFullCard()&#xD;
+[xUnit.net 00:00:00.87]         --- End of stack trace from previous location ---&#xD;
+info: Microsoft.EntityFrameworkCore.Update[30100]&#xD;
+      Saved 1 entities to in-memory store.&#xD;
+[xUnit.net 00:00:00.88]       System.Net.Http.HttpRequestException : Response status code does not indicate success: 404 (Not Found).&#xD;
+[xUnit.net 00:00:00.88]       Stack Trace:&#xD;
+[xUnit.net 00:00:00.88]            at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()&#xD;
+[xUnit.net 00:00:00.88]            at System.Net.Http.Json.HttpClientJsonExtensions.&lt;FromJsonAsyncCore&gt;g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:00.88]         H:\git\repos\Web3course\Web3course.Tests\AppointmentsApiTests.cs(131,0): at Web3course.Tests.AppointmentsApiTests.CreatedAppointment_CanBeReadById()&#xD;
+[xUnit.net 00:00:00.88]         --- End of stack trace from previous location ---&#xD;
+info: Microsoft.EntityFrameworkCore.Update[30100]&#xD;
+      Saved 1 entities to in-memory store.&#xD;
+[xUnit.net 00:00:00.89]       Assert.Matches() Failure: Pattern not found in value&#xD;
+[xUnit.net 00:00:00.89]       Regex: "/api/appointments/\\d+$"&#xD;
+[xUnit.net 00:00:00.89]       Value: "http://localhost/api/Appointments?id=3"&#xD;
+[xUnit.net 00:00:00.89]       Stack Trace:&#xD;
+[xUnit.net 00:00:00.89]         H:\git\repos\Web3course\Web3course.Tests\AppointmentsApiTests.cs(48,0): at Web3course.Tests.AppointmentsApiTests.PostValidRequest_Returns201AndLocation()&#xD;
+[xUnit.net 00:00:00.89]         --- End of stack trace from previous location ---&#xD;
+info: Microsoft.EntityFrameworkCore.Update[30100]&#xD;
+      Saved 1 entities to in-memory store.&#xD;
+[xUnit.net 00:00:00.89]       Assert.Equal() Failure: Values differ&#xD;
+[xUnit.net 00:00:00.89]       Expected: BadRequest&#xD;
+[xUnit.net 00:00:00.89]       Actual:   Created&#xD;
+[xUnit.net 00:00:00.89]       Stack Trace:&#xD;
+[xUnit.net 00:00:00.89]         H:\git\repos\Web3course\Web3course.Tests\AppointmentsApiTests.cs(96,0): at Web3course.Tests.AppointmentsApiTests.PostDateInPast_Returns400()&#xD;
+[xUnit.net 00:00:00.89]         --- End of stack trace from previous location ---&#xD;
+info: Microsoft.EntityFrameworkCore.Update[30100]&#xD;
+      Saved 1 entities to in-memory store.&#xD;
+[xUnit.net 00:00:00.89]       Assert.Equal() Failure: Values differ&#xD;
+[xUnit.net 00:00:00.89]       Expected: BadRequest&#xD;
+[xUnit.net 00:00:00.89]       Actual:   Created&#xD;
+[xUnit.net 00:00:00.89]       Stack Trace:&#xD;
+[xUnit.net 00:00:00.89]         H:\git\repos\Web3course\Web3course.Tests\AppointmentsApiTests.cs(64,0): at Web3course.Tests.AppointmentsApiTests.PostEmptyName_Returns400()&#xD;
+[xUnit.net 00:00:00.89]         --- End of stack trace from previous location ---&#xD;
+info: Microsoft.EntityFrameworkCore.Update[30100]&#xD;
+      Saved 1 entities to in-memory store.&#xD;
+[xUnit.net 00:00:00.90]       Assert.Equal() Failure: Values differ&#xD;
+[xUnit.net 00:00:00.90]       Expected: OK&#xD;
+[xUnit.net 00:00:00.90]       Actual:   NotFound&#xD;
+[xUnit.net 00:00:00.90]       Stack Trace:&#xD;
+[xUnit.net 00:00:00.90]         H:\git\repos\Web3course\Web3course.Tests\AppointmentsApiTests.cs(144,0): at Web3course.Tests.AppointmentsApiTests.GetAppointments_ReturnsList()&#xD;
+[xUnit.net 00:00:00.90]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:00.90]       Assert.Equal() Failure: Values differ&#xD;
+[xUnit.net 00:00:00.90]       Expected: NotFound&#xD;
+[xUnit.net 00:00:00.90]       Actual:   BadRequest&#xD;
+[xUnit.net 00:00:00.90]       Stack Trace:&#xD;
+[xUnit.net 00:00:00.90]         H:\git\repos\Web3course\Web3course.Tests\AppointmentsApiTests.cs(112,0): at Web3course.Tests.AppointmentsApiTests.PostUnknownService_Returns404()&#xD;
+[xUnit.net 00:00:00.90]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:00.92]   Finished:    Web3course.Tests&#xD;
+</StdOut>
+    </Output>
+    <RunInfos>
+      <RunInfo computerName="DANIL" outcome="Error" timestamp="2026-11-29T19:03:42.5065236+03:00">
+        <Text>[xUnit.net 00:00:00.86]     Web3course.Tests.AppointmentsApiTests.PostShortPhone_Returns400 [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DANIL" outcome="Error" timestamp="2026-11-29T19:03:42.5086237+03:00">
+        <Text>[xUnit.net 00:00:00.87]     Web3course.Tests.CatalogApiTests.GetServiceBySlug_ReturnsFullCard [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DANIL" outcome="Error" timestamp="2026-11-29T19:03:42.5208805+03:00">
+        <Text>[xUnit.net 00:00:00.88]     Web3course.Tests.AppointmentsApiTests.CreatedAppointment_CanBeReadById [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DANIL" outcome="Error" timestamp="2026-11-29T19:03:42.5271561+03:00">
+        <Text>[xUnit.net 00:00:00.89]     Web3course.Tests.AppointmentsApiTests.PostValidRequest_Returns201AndLocation [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DANIL" outcome="Error" timestamp="2026-11-29T19:03:42.5298147+03:00">
+        <Text>[xUnit.net 00:00:00.89]     Web3course.Tests.AppointmentsApiTests.PostDateInPast_Returns400 [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DANIL" outcome="Error" timestamp="2026-11-29T19:03:42.5326313+03:00">
+        <Text>[xUnit.net 00:00:00.89]     Web3course.Tests.AppointmentsApiTests.PostEmptyName_Returns400 [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DANIL" outcome="Error" timestamp="2026-11-29T19:03:42.5370875+03:00">
+        <Text>[xUnit.net 00:00:00.90]     Web3course.Tests.AppointmentsApiTests.GetAppointments_ReturnsList [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DANIL" outcome="Error" timestamp="2026-11-29T19:03:42.5435064+03:00">
+        <Text>[xUnit.net 00:00:00.90]     Web3course.Tests.AppointmentsApiTests.PostUnknownService_Returns404 [FAIL]</Text>
+      </RunInfo>
+    </RunInfos>
+  </ResultSummary>
+</TestRun>

@@ -31,7 +31,7 @@ export default function ServiceInfoPage({ onBook }) {
                 <div className="service-info-background">
                     <div className="main-info">{service.description}</div>
                     <div className="main-photo">
-                        <img src={service.image} alt={service.title} />
+                        <img src={service.image} alt={service.title} decoding="async" />
                     </div>
                 </div>
                 <div className="head-other-info">
