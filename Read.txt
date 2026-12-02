@@ -1,36 +1,33 @@
-## 1. Быстрый старт (Docker)
+1. Быстрый старт (Docker)
 
-**Требуется:** Docker Desktop 4.x (Windows/macOS) или Docker Engine + Compose v2 (Linux).
+Требуется:Docker Desktop 4.x (Windows/macOS) или Docker Engine + Compose v2 (Linux).
 
-```bash
+bash
 git clone <адрес-репозитория> Web3course
 cd Web3course
 docker compose up -d --build
-```
 
-Сайт: **http://localhost:8080**
+
+Сайт: http://localhost:8080
 
 Готовность
 проверяется командой:
 
-```bash
+bash
 docker compose ps
-```
 
-## 2. Остановка и удаление
 
-```bash
+2. Остановка и удаление
+
+bash
 docker compose stop        # остановить, данные сохраняются
 docker compose up -d       # снова запустить
 docker compose down        # удалить контейнеры и сеть, данные в томе остаются
 docker compose down -v     # удалить вместе с базой
-```
+
 
 Полный сброс и повторная инициализация (проверка «с нуля»):
 
-```bash
+bash
 docker compose down -v
 docker compose up -d --build
-```
-
----
